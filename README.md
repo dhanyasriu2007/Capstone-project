@@ -1,121 +1,16 @@
-# 📚 Smart Study Planner
+# React + Vite
 
-## Project Overview
-Smart Study Planner is a web-based application developed using the MERN Stack. It helps students organize their study schedules, manage academic tasks, track learning progress, and improve time management.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## 🎯 Objectives
-- Organize daily study activities.
-- Manage academic tasks and deadlines.
-- Monitor study progress.
-- Set study reminders.
-- Track study sessions and time.
+Currently, two official plugins are available:
 
-## 🚀 Features
-- **User Authentication:** Login and Registration.
-- **Dashboard:** View total, pending, and completed tasks.
-- **Task Management:** Add, update, delete, and manage study tasks.
-- **Progress Tracking:** Monitor completed study activities.
-- **Reminders:** Organize study schedules and deadlines.
-- **Study Sessions:** Manage focused study sessions using a timer.
-- **Responsive UI:** User-friendly dashboard design.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## 🛠️ Technologies Used
+## React Compiler
 
-**Frontend**
-- React.js
-- HTML
-- CSS
-- JavaScript
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-**Backend**
-- Node.js
-- Express.js
+## Expanding the Oxlint configuration
 
-**Database**
-- MongoDB
-- Mongoose
-
-**Tools**
-- Visual Studio Code
-- GitHub
-- Vercel
-- MongoDB Compass
-
-## 📂 Project Structure
-
-```text
-smart-study-planner/
-│
-├── client/
-│   ├── src/
-│   ├── public/
-│   └── package.json
-│
-├── server/
-│   ├── config/
-│   ├── models/
-│   ├── routes/
-│   ├── controllers/
-│   └── package.json
-│
-└── README.md
-```
-
-## ⚙️ Installation and Setup
-
-### 1. Clone the Repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### 2. Open Project Folder
-
-```bash
-cd smart-study-planner
-```
-
-### 3. Install Frontend Dependencies
-
-```bash
-cd client
-npm install
-```
-
-### 4. Start Frontend
-
-```bash
-npm run dev
-```
-
-### 5. Install Backend Dependencies
-
-Open another terminal:
-
-```bash
-cd server
-npm install
-```
-
-### 6. Start Backend
-
-```bash
-npm run dev
-```
-
-Configure MongoDB connection and environment variables in the server `.env` file.
-
-## 💡 Applications
-- Academic schedule management.
-- Daily study planning.
-- Exam preparation.
-- Assignment tracking.
-- Personal productivity improvement.
-
-## 🔮 Future Enhancements
-- AI-based personalized study recommendations.
-- Smart notification system.
-- Weekly and monthly performance reports.
-- Mobile application integration.
-- Advanced analytics and visualization.
-
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
